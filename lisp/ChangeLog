@@ -1,3 +1,14 @@
+2026-12-22  Michael Albinus  <michael.albinus@gmx.de>
+
+	* tramp.el (tramp-skeleton-file-exists-p): Remove superfluous check.
+
+2026-12-22  Naoya Yamashita  <conao3@gmail.com>
+
+	* tramp.el (tramp-skeleton-file-exists-p): Reuse cached
+	"file-attributes" values, including cached nil, after calling
+	`file-symlink-p' so BODY does not run a redundant remote check.
+	(Bug#82466)
+
 2026-12-19  Michael Albinus  <michael.albinus@gmx.de>
 
 	* tramp-sh.el (tramp-maybe-open-connection): Determine options
